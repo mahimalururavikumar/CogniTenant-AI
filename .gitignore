@@ -1,0 +1,20 @@
+# Build & IDE
+target/
+build/
+.gradle/
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
